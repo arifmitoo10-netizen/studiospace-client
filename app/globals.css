@@ -1,0 +1,105 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: light --default, dark --prefersdark;
+}
+
+@plugin "daisyui/theme" {
+  name: "light";
+  default: true;
+  color-scheme: light;
+  --color-base-100: #fffaf5;
+  --color-base-200: #fbeede;
+  --color-base-300: #f0dcc6;
+  --color-base-content: #231a14;
+  --color-primary: #e8590c;
+  --color-primary-content: #ffffff;
+  --color-secondary: #2b2118;
+  --color-secondary-content: #fff6ec;
+  --color-accent: #f59f00;
+  --color-accent-content: #231a14;
+  --color-neutral: #2b2118;
+  --color-neutral-content: #fff6ec;
+  --color-info: #1c7ed6;
+  --color-info-content: #ffffff;
+  --color-success: #2f9e44;
+  --color-success-content: #ffffff;
+  --color-warning: #f08c00;
+  --color-warning-content: #231a14;
+  --color-error: #e03131;
+  --color-error-content: #ffffff;
+  --radius-box: 1rem;
+  --radius-field: 0.6rem;
+  --radius-selector: 0.6rem;
+}
+
+@plugin "daisyui/theme" {
+  name: "dark";
+  prefersdark: true;
+  color-scheme: dark;
+  --color-base-100: #15110e;
+  --color-base-200: #1d1814;
+  --color-base-300: #2c251f;
+  --color-base-content: #f6ece0;
+  --color-primary: #ff7a2f;
+  --color-primary-content: #1a0d03;
+  --color-secondary: #f6ece0;
+  --color-secondary-content: #15110e;
+  --color-accent: #fcc419;
+  --color-accent-content: #15110e;
+  --color-neutral: #2c251f;
+  --color-neutral-content: #f6ece0;
+  --color-info: #4dabf7;
+  --color-info-content: #0b1a28;
+  --color-success: #51cf66;
+  --color-success-content: #0b1f0f;
+  --color-warning: #ffa94d;
+  --color-warning-content: #2a1700;
+  --color-error: #ff6b6b;
+  --color-error-content: #2a0808;
+  --radius-box: 1rem;
+  --radius-field: 0.6rem;
+  --radius-selector: 0.6rem;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Consistent main heading style used by every section */
+.section-title {
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: var(--color-base-content);
+}
+.section-sub {
+  margin-top: 0.75rem;
+  max-width: 40rem;
+  line-height: 1.7;
+  opacity: 0.7;
+}
+.section-wrap {
+  max-width: 80rem;
+  margin-inline: auto;
+  padding: 4.5rem 1rem;
+}
+@media (min-width: 640px) {
+  .section-wrap { padding-inline: 1.5rem; }
+}
+
+/* Same primary button look everywhere */
+.btn-brand {
+  @apply btn btn-primary rounded-full font-semibold shadow-md;
+}
+
+/* Equal image height for cards */
+.card-img {
+  height: 13rem;
+  width: 100%;
+  object-fit: cover;
+}
+
+.swiper-pagination-bullet-active {
+  background: var(--color-primary) !important;
+}
